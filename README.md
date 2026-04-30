@@ -9,3 +9,7 @@ Options:
   -m, --max-repeat <MAX_REPEAT>  [default: 5]
   -h, --help                     Print help
   -V, --version                  Print version
+
+# IMPORTANT
+Wordlists are stored entirely in memory while being created.
+I will change this later to an incremental writing approach.
